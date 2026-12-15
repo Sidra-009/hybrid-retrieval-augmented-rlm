@@ -4,55 +4,55 @@
   "top_k": 3,
   "num_questions": 27,
   "embedding_match_threshold": 0.55,
-  "timestamp": 1796667881.832487,
+  "timestamp": 1797294057.572677,
   "results": [
     {
       "method": "Baseline RLM",
-      "accuracy": 70.37037037037037,
-      "accuracy_keyword": 70.37037037037037,
-      "avg_cost": 0.0019839506360415453,
-      "p50_latency": 11.062802860309434,
-      "avg_tokens": 195,
+      "accuracy": 55.55555555555556,
+      "accuracy_keyword": 55.55555555555556,
+      "avg_cost": 0.0020761141659375254,
+      "p50_latency": 10.433410726125276,
+      "avg_tokens": 194,
       "total_queries": 27,
-      "correct_answers": 19,
+      "correct_answers": 15,
       "mock_fallback_count": 0,
-      "batch_wall_clock_s": 0.0001019830000359434
+      "batch_wall_clock_s": 9.838399998329805e-05
     },
     {
       "method": "Hybrid (fixed_k)",
       "accuracy": 74.07407407407408,
       "accuracy_keyword": 74.07407407407408,
-      "avg_cost": 0.0020851194395707234,
-      "p50_latency": 9.55173364645061,
-      "avg_tokens": 174,
+      "avg_cost": 0.0019760313398851878,
+      "p50_latency": 9.717471864193552,
+      "avg_tokens": 218,
       "total_queries": 27,
       "correct_answers": 20,
       "mock_fallback_count": 0,
-      "batch_wall_clock_s": 11.53058970699999
+      "batch_wall_clock_s": 11.962564183000012
     },
     {
       "method": "Hybrid + AutoHealer",
-      "accuracy": 77.77777777777779,
-      "accuracy_keyword": 77.77777777777779,
-      "avg_cost": 0.002171603555768951,
-      "p50_latency": 10.618170740573891,
-      "avg_tokens": 207,
+      "accuracy": 66.66666666666666,
+      "accuracy_keyword": 66.66666666666666,
+      "avg_cost": 0.0019421238663170617,
+      "p50_latency": 9.84451338747868,
+      "avg_tokens": 190,
       "total_queries": 27,
-      "correct_answers": 21,
+      "correct_answers": 18,
       "mock_fallback_count": 0,
-      "batch_wall_clock_s": 11.548001306999993
+      "batch_wall_clock_s": 11.976802681999999
     },
     {
       "method": "Hybrid + Parallel",
-      "accuracy": 62.96296296296296,
-      "accuracy_keyword": 62.96296296296296,
-      "avg_cost": 0.001962436316701141,
-      "p50_latency": 11.779051941552762,
-      "avg_tokens": 204,
+      "accuracy": 77.77777777777779,
+      "accuracy_keyword": 77.77777777777779,
+      "avg_cost": 0.0019956472582814645,
+      "p50_latency": 8.976075183472439,
+      "avg_tokens": 212,
       "total_queries": 27,
-      "correct_answers": 17,
+      "correct_answers": 21,
       "mock_fallback_count": 0,
-      "batch_wall_clock_s": 19.19791306100001
+      "batch_wall_clock_s": 19.164637271000004
     }
   ]
 }
