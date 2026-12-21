@@ -4,55 +4,55 @@
   "top_k": 3,
   "num_questions": 27,
   "embedding_match_threshold": 0.55,
-  "timestamp": 1797294057.572677,
+  "timestamp": 1797861951.3032722,
   "results": [
     {
       "method": "Baseline RLM",
-      "accuracy": 55.55555555555556,
-      "accuracy_keyword": 55.55555555555556,
-      "avg_cost": 0.0020761141659375254,
-      "p50_latency": 10.433410726125276,
-      "avg_tokens": 194,
+      "accuracy": 70.37037037037037,
+      "accuracy_keyword": 70.37037037037037,
+      "avg_cost": 0.0019151422701684233,
+      "p50_latency": 11.607909120241862,
+      "avg_tokens": 178,
       "total_queries": 27,
-      "correct_answers": 15,
+      "correct_answers": 19,
       "mock_fallback_count": 0,
-      "batch_wall_clock_s": 9.838399998329805e-05
+      "batch_wall_clock_s": 0.00013407800000209136
     },
     {
       "method": "Hybrid (fixed_k)",
-      "accuracy": 74.07407407407408,
-      "accuracy_keyword": 74.07407407407408,
-      "avg_cost": 0.0019760313398851878,
-      "p50_latency": 9.717471864193552,
-      "avg_tokens": 218,
-      "total_queries": 27,
-      "correct_answers": 20,
-      "mock_fallback_count": 0,
-      "batch_wall_clock_s": 11.962564183000012
-    },
-    {
-      "method": "Hybrid + AutoHealer",
       "accuracy": 66.66666666666666,
       "accuracy_keyword": 66.66666666666666,
-      "avg_cost": 0.0019421238663170617,
-      "p50_latency": 9.84451338747868,
-      "avg_tokens": 190,
+      "avg_cost": 0.0020554342016407367,
+      "p50_latency": 10.134325486879401,
+      "avg_tokens": 203,
       "total_queries": 27,
       "correct_answers": 18,
       "mock_fallback_count": 0,
-      "batch_wall_clock_s": 11.976802681999999
+      "batch_wall_clock_s": 9.068290660000002
+    },
+    {
+      "method": "Hybrid + AutoHealer",
+      "accuracy": 70.37037037037037,
+      "accuracy_keyword": 70.37037037037037,
+      "avg_cost": 0.001962391305635845,
+      "p50_latency": 10.011108467425979,
+      "avg_tokens": 201,
+      "total_queries": 27,
+      "correct_answers": 19,
+      "mock_fallback_count": 0,
+      "batch_wall_clock_s": 8.984645409999985
     },
     {
       "method": "Hybrid + Parallel",
-      "accuracy": 77.77777777777779,
-      "accuracy_keyword": 77.77777777777779,
-      "avg_cost": 0.0019956472582814645,
-      "p50_latency": 8.976075183472439,
-      "avg_tokens": 212,
+      "accuracy": 62.96296296296296,
+      "accuracy_keyword": 62.96296296296296,
+      "avg_cost": 0.002030007520579692,
+      "p50_latency": 9.220258494204646,
+      "avg_tokens": 201,
       "total_queries": 27,
-      "correct_answers": 21,
+      "correct_answers": 17,
       "mock_fallback_count": 0,
-      "batch_wall_clock_s": 19.164637271000004
+      "batch_wall_clock_s": 18.38402223700001
     }
   ]
 }
